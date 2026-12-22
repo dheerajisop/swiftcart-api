@@ -278,4 +278,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Contact
 
-Yonas Mekonnen - [Portfolio](https://yonas-mekonnen-portfolio.vercel.app/) - myonas886@gmail.com
+Dheeraj Kumar - dheerajis01023@gmail.com
